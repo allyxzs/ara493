@@ -1,0 +1,5 @@
+# Baralho de exemplo do ARA 493 — frente<TAB>verso<TAB>baralho<TAB>tags
+Git: como reescrever os últimos 3 commits?	git rebase -i HEAD~3	Git	rebase
+Python: dataclass imutável se declara como?	@dataclass(frozen=True)	Python	dataclass
+HTTP: 304 significa o quê?	Not Modified: use a cópia do cache	HTTP	cache
+SQL: INNER JOIN × LEFT JOIN?	INNER só casados; LEFT mantém a esquerda	SQL	join
